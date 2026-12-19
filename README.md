@@ -30,7 +30,7 @@ This was a collaborative project completed for **[COSC 4368 / Fall 2025]**.
 ### Teammates
 * **Teammate 1** ([@222josey](https://github.com/222josey) — Responsible for majority of the data preprocessing, implemented and trained the Linear Regression model, wrote the Exploratory Data Analysis, Preprocessing, and section 5.1 under Experiments.
 * **Teammate 2** ([@alesanaya](https://github.com/username)) — Implemented and trained the Random Forest model, helped evaluate all the models, and wrote section 5.2 under Experiments, the Conclusion, and Final Test Rankings.
-* **Teammate 2** ([@Basicprogrammer71](https://github.com/Basicprogrammer71)) — Collected the data from CryptoDataDownload.com, implemented and trained the Huber Regression model, wrote the Background, Data section, and Political Influence and Institutional Investment.
+* **Teammate 3** ([@Basicprogrammer71](https://github.com/Basicprogrammer71)) — Collected the data from CryptoDataDownload.com, implemented and trained the Huber Regression model, wrote the Background, Data section, and Political Influence and Institutional Investment.
 
 ---
 
